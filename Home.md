@@ -1,0 +1,2 @@
+Welcome to the project-1-105 wiki!
+In this project, we will build a book review website. Users will be able to register for our website and then log in using their username, email, and password. Once they log in, they will be able to search for books, leave reviews for individual books, and see the reviews made by other people. we will also use a third-party API by Goodreads, another book review website, to pull in ratings from a broader audience. Finally, users will be able to query for book details and book reviews programmatically via our website’s API.
