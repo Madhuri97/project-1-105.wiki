@@ -1,0 +1,1 @@
+The User should be able to submit a review of the particular book on the book page. The review may be a rating on a scale of 1 to 5 along with text component to the  review where the user can write their opinion about the content of the book. For the same book, users can submit multiple reviews.
