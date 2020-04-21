@@ -1,0 +1,1 @@
+Book page is the field where user can view the details about the book. When the users click on a book from the results of the search page, they will be taken to a book page,the book page consists of the details about the book title, author, publication year, ISBN number, and any reviews that users have left for the book on our website.
